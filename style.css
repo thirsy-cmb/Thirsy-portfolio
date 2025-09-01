@@ -1,0 +1,222 @@
+*{
+  padding:0;
+  margin:0;
+  font-family:'poppins',sans-serif;
+  box-sizing: border-box;
+}
+
+html{
+  overflow-x: hidden;
+}
+.logo{
+  color: black;
+  font-size: 2rem;
+  font-weight: bolder;}
+
+.logo span{
+  color: rgb(109,67,0);
+  text-shadow:0 0 10px rgb(109,67,0);
+}
+
+
+
+.hamburg.cancel{
+  cursor:pointer;
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  color: black;
+  font-size: 2rem;
+  display: none;
+}
+
+.nav-Container.links{
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.nav-Container.links a{
+  position: relative;
+  font-size: 1.2rem;
+  color: black;
+  text-decoration: none;
+  font-weight: 500;
+  transform: o 0.3s linear;
+}
+
+.nav-Container.links a::before{
+  position: absolute;
+  content:
+  bottom:3px;
+  left: 0;
+  width:0;
+  height: 3px;
+  background-color: rgb(109,67,0);
+  transition: 0.2em linear;
+}
+
+.nav-Container.links a:hover::before{
+  width: 100%
+}
+
+.main-Container{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content:space-evenly;
+  align-items: center;
+}
+
+.main-Container.images{
+  z-index: -1;
+  width: 50%;
+}
+
+.main-Container.images img{
+  width:100%;
+}
+
+.main-Container.Content{
+  color: black;
+  width:40%;
+  min-height: 100px;
+}
+
+.content h1{
+  font-size: clamp(1rem,2rem+5vw,3rem);
+}
+
+.content h1 span{
+  color: rgb(109,67,0);
+  
+}
+
+.content.typewriter{
+  font-weight: 600;
+  font-size:(1rem,1rem+5rem,2rem);
+}
+
+.content.typewriter span{
+  color: rgb(109,67,0);
+  font-size: 2.5rem;
+  text-shadow:0 0 5Px  rgb(109,67,0);
+  position: relative;
+  transition: 0.3s linear;
+}
+
+.tpyewriter span::before{
+  content:"Developper";
+  animation: words 15s infinite;
+}
+
+.tpyewriter span::after{
+  content: "";
+  position: absolute;
+  width: calc(100%+8px);
+  height:100%;
+  border-left: 3px solid black;
+  animation:cursor 0.6Px linear;
+  
+}
+
+@keyframes cursor{
+  to{
+    border-left:3Px solid #b74b4b;
+  }
+}
+
+@keyframes words{
+  10%,33%{
+    content: "Developper";
+  }
+  34%,66%{
+    content:"Designer";
+  }
+  67%,100%{
+    content:"Student";
+  }
+}
+;
+
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fa;
+  color: #333;
+}
+
+header {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: square inside;
+}
+
+.project {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form input, form textarea {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+form button:hover {
+  background: #023e8a;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0077b6;
+  color: white;
+}
